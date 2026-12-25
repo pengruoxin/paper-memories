@@ -10,7 +10,12 @@ label{font-size:15px;letter-spacing:.12em}button,input{display:block;width:min(1
 .books{display:flex;align-items:center;gap:clamp(16px,5vw,60px)}#shelf button{width:min(41vw,33vh,300px);height:min(59vw,47vh,420px);outline-offset:-10px}
 #shelf #trip{background:linear-gradient(90deg,#183832,#54867a 5%,#244a43 7%,#376961 9%,#305b56 90%,#163a36);transform:rotate(4deg);box-shadow:inset 1px 1px #ebbd8a,3px 4px #f6e5bf,6px 7px #dabe91,8px 9px #153b35,12px 23px 29px #552b194d}
 #shelf #trip:hover{transform:rotate(1deg) translateY(-6px)}#shelf #trip:before{content:'✧'}#shelf strong{font-size:clamp(18px,5vw,28px);margin:16px 0}#shelf small{font-size:clamp(11px,3vw,14px)}
-</style><main id="shelf"><h1>我们的记忆</h1><div class=books><button id="book"><strong>纸上相逢</strong><small>2015 – 2021</small></button><button id=trip onclick="location.href='./xian.html'"><strong>西安见</strong><small>2023 · 05</small></button></div><p>轻触封面，翻开我们的故事</p></main>
+
+#shelf .books{gap:4vw;justify-content:center}#shelf button{width:min(26vw,32vh,282px);height:min(37vw,46vh,408px)}
+#shelf #ly{background:linear-gradient(90deg,#563421,#ad7842 5%,#724226 7%,#aa6831 9%,#9b5a26 91%,#744420);transform:rotate(-2deg)}#shelf #ly:before{content:'❧'}#shelf #ly:hover{transform:translateY(-7px)}
+#shelf strong{font-size:clamp(16px,2.65vw,27px)}
+@media(max-width:680px){#shelf .books{display:grid;grid-template-columns:repeat(2,auto);gap:3vh 6vw}#shelf button{width:min(38vw,22vh);height:min(54vw,31vh);margin:0}#shelf #ly{grid-column:span 2;justify-self:center}#shelf strong{margin:9px 0;font-size:clamp(14px,4vw,20px)}#shelf button:before{font-size:26px}#shelf h1{margin-bottom:22px}#shelf p{margin-top:24px}}
+</style><main id="shelf"><h1>我们的记忆</h1><div class=books><button id="book"><strong>纸上相逢</strong><small>2015 – 2021</small></button><button id=trip onclick="location.href='./xian.html'"><strong>西安见</strong><small>2023 · 05</small></button><button id=ly onclick="location.href='./luoyang.html'"><strong>十月在洛阳</strong><small>2023 · 10</small></button></div><p>轻触封面，翻开我们的故事</p></main>
 <form hidden><svg width="58" height="48" viewBox="0 0 58 48" fill="none" stroke="#995238" stroke-width="1.5"><path d="M3 12Q18 11 29 21Q40 11 55 12V40Q40 39 29 46Q17 39 3 40ZM29 21V46"/><path fill="#b95037" d="M29 15C15 5 24 0 29 5C34 0 43 5 29 15"/></svg><h1>纸上相逢</h1><p>2015–2021</p><label>输入六位密码，翻开我们的故事<input type=password inputmode=numeric autocomplete=off maxlength=6 pattern="[0-9]{6}" required></label><button>翻开纪念册</button><output aria-live=polite></output><button type="button" id="return">返回书架</button></form>
 <script>
 const form=document.querySelector('form'),input=document.querySelector('input'),out=document.querySelector('output'),btn=document.querySelector('button')
